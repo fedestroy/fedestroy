@@ -28,5 +28,7 @@ Estudiante de la **Tecnicatura Universitaria en Programación** en **UTN FRSR** 
 - Sistemas y prácticas académicas de programación y backend.
 - Proyectos personales de desarrollo web, bases de datos y automatización.
 - Pruebas y documentación de casos de prueba y reportes de incidencias.
+- E-Commerce
+- Proyecto Mundora
 
 ---
